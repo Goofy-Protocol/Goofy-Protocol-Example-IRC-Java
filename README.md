@@ -11,7 +11,7 @@ Extracted from my original [repo](https://github.com/marceldobehere/goofy-protoc
 ## Notes
 This is still very WIP.
 
-Demo instance currently hosted here: https://goofy-irc.rocc.systems
+Demo instance currently hosted here: https://goofy-irc.rocc.systems (TODO)
 
 ## Features
 (TODO)
@@ -48,7 +48,7 @@ The dev and prod Profiles use different databases and the test Profile uses an i
 
 
 ## API Docs
-The actual specs can be found by starting the application in the `dev` Profile and checking http://localhost:8080/swagger-ui/index.html.
+The actual specs can be found by starting the application in the `dev` Profile and checking http://localhost:8090/swagger-ui/index.html.
 
 (TODO)
 
